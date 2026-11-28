@@ -1,29 +1,28 @@
-## Ujjwal Dahiya — SDET Co-op Candidate
+## Ujjwal Dahiya — SDET & AI Engineering
 
-**I build test infrastructure where the AI is the tester — not just a tool the tester uses.**
+**I build test infrastructure where the AI is the tester, not just a tool the tester uses.**
 
-📍 Langley, BC &nbsp;|&nbsp; MSc Applied Computer Science, Fairleigh Dickinson University &nbsp;|&nbsp; Open to SDET Co-op — Sept 2026
-
----
-
-### What makes my work different
-
-Most SDET candidates automate tests. I build multi-agent systems — orchestrated with LangGraph — that autonomously review code, generate and execute real tests, and post evidence-based reports without human intervention.
+🔬 Full-Stack Software Developer (AI Agents & Automation) Co-op @ eSparkify (Sept 2026 – Present)
+🔧 Contributing to [langfuse/langfuse-python](https://github.com/langfuse/langfuse-python)
+📍 Langley, BC | MSc Applied Computer Science, FDU | Also open to SDET & AI Engineering roles
 
 ---
 
-## Agentic AI QA Copilot — Multi-Agent Pipeline (Flagship)
+## Agentic AI QA Copilot — Flagship Project
 
-PR URL in → three LangGraph agents review, generate real pytest tests, execute them, and post an evidence-based report → all autonomous.
+PR URL in → three-stage LangGraph workflow reviews code, generates real pytest tests, executes them in a hardened Docker sandbox, and posts an evidence-based report → all autonomous.
 
 ![Demo](https://raw.githubusercontent.com/ujjwaldahiya399/Agentic-AI-QA-Copilot/main/demo.gif)
 
 **[View Repo →](https://github.com/ujjwaldahiya399/Agentic-AI-QA-Copilot)**
 
+---
+
 ### Projects
 
 | Project | The problem it solves |
 |---------|----------------------|
+| [Chat with Your Repo](https://github.com/ujjwaldahiya399/chat-with-your-repo) | RAG app for codebases — AST-aware retrieval, answer faithfulness evaluation · [Live Demo](https://chat-with-your-repo.vercel.app/) |
 | [Self-Healing Playwright Tests](https://github.com/ujjwaldahiya399/Self-Healing-Playwright-Tests-with-AI) | Broken DOM selectors detected and fixed at runtime by LLM — no manual test maintenance |
 | [Visual Regression with AI](https://github.com/ujjwaldahiya399/visual-regression-testing-with-AI-diff-analysis) | Pixel diffs classified as genuine bug vs intentional change — cuts false-positive triage time |
 | [AI Test Case Generator](https://github.com/ujjwaldahiya399/AI-test-case-generator-using-Groq-API) | Feature requirements in → structured pytest test cases out · Dockerized · CI/CD on every push |
@@ -34,7 +33,7 @@ PR URL in → three LangGraph agents review, generate real pytest tests, execute
 
 ### Stack
 
-`Python` `LangGraph` `Playwright` `pytest` `Selenium` `Docker` `GitHub Actions` `Groq API` `LLaMA 3.3 70B` `Postman` `JIRA` `Linux`
+`Python` `LangGraph` `FastAPI` `Playwright` `pytest` `Selenium` `Pydantic` `Docker` `GitHub Actions` `ChromaDB` `FastEmbed` `Langfuse` `Groq API` `LLaMA 3.3 70B` `React` `Postman` `JIRA` `Linux`
 
 ---
 
